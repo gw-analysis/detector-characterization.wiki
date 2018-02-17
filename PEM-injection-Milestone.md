@@ -9,8 +9,11 @@
 - [三代]オンドトリをIYCに設置 #57
 - まとめる　#56
 #### Goal : IYCのPEMインジェクションのドキュメント作り （長野、下田、宮崎）
-- ?
-- ?
+- [長野・下田] 測定セットアップをまとめる [#60](https://github.com/gw-analysis/detector-characterization/issues/60)
+- [端山] seikaiにデータを転送する [#60](https://github.com/gw-analysis/detector-characterization/issues/60)
+- [長野・下田・宮崎] 線形解析をおこなう [#61](https://github.com/gw-analysis/detector-characterization/issues/61)
+- [端山・長野・下田・宮崎] **非**線形解析をおこなう [#62](https://github.com/gw-analysis/detector-characterization/issues/62)
+- レポートをまとめる　[#63](https://github.com/gw-analysis/detector-characterization/issues/63)
 
 ### 03/05-03/16 
 - ３/12から
