@@ -15,8 +15,11 @@
 - [端山・長野・下田・宮崎] **非**線形解析をおこなう [#62](https://github.com/gw-analysis/detector-characterization/issues/62)
 - レポートをまとめる　[#63](https://github.com/gw-analysis/detector-characterization/issues/63)
 
-### 03/05-03/16 
-- ３/12から
+### 03/12-03/30 
+#### Goal (On-site)： WAB以外のセンサーのインストールと、それら(特に地震計)の運用方法の確立およびドキュメント化 (三代、谷岡)
+#### Goal (Off-site)： リハーサル第1回の解析の続きと、アクチュエータの準備 (長野、下田、高野、宮崎)
+
+
 ### 03/19-03/30 
 ### 04/02-04/13 
 ### 04/16-04/27 
